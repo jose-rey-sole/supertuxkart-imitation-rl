@@ -1,0 +1,30 @@
+# entorno y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.ipynb_checkpoints/
+# pesos y estados de entrenamiento (no se versionan)
+*.pt
+*.pth
+*.ckpt
+*.state
+*.npz
+*.npy
+*.h5
+*.zip
+# datos, salidas y registros
+data/
+runs/
+logs/
+*.log
+*.mp4
+# assets y binarios del juego (se obtienen por su cuenta)
+assets/
+*.stkgui
+# credenciales y archivos locales
+.env
+*token*
+*.pem
+
