@@ -7,6 +7,10 @@ función de recompensa propia. Proyecto final del curso de Deep Learning (UTEC, 
 > El juego es **SuperTuxKart** (software libre), controlado con el toolkit del curso (`stk_agent`, sobre PySuperTuxKart2).
 > No se usa ningún juego, ROM ni emulador de Nintendo.
 
+![El agente entregado conduciendo en candela_city](media/agente_pc2.gif)
+
+*El agente entregado (PC2) en `candela_city`, en una carrera de 8 karts contra los bots del juego.*
+
 ## Problema y objetivo
 Un único agente por grupo debía completar circuitos y obtener la mejor posición frente a los agentes de otros grupos.
 Restricciones de ejecución: la política solo ve el **RGB con HUD** (30 Hz); controla `steer`, `acceleration`, `brake`,
